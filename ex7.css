@@ -1,0 +1,155 @@
+body{
+    background-color: hsl(221, 100%, 96%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+}
+/*----------------------------------------main div-----------------------------------------*/
+.container{
+    width: 700px;
+    height: 500px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 25px;
+    display: flex;
+}
+
+/*-----------------------------------------------------------------------------------------------*/
+/*-------------------------------------------BOX------------------------------------------------*/
+.container .box{
+    text-align: center;
+    align-items: center;
+    width: 300px;
+    height: 460px;
+    background-image: linear-gradient(to top, hsl(241, 81%, 54%), hsl(252, 100%, 67%) );
+    border-radius: 25px;
+    padding: 20px;
+}
+.box .result{
+    color: hsl(241, 100%, 89%);
+    font-size: 22px;
+    font-weight: 700;
+}
+.box .great{
+    color: hsl(0, 0%, 100%);
+}
+.box .text{
+    color: hsl(241, 100%, 89%);
+    padding: 5px;
+    margin: 10px;
+}
+/*-----------------------------------------------------------------------------------------------*/
+/*------------------------------------------PROCENT---------------------------------------------*/
+.box .number{
+    overflow: hidden;
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    background-image: linear-gradient(to top, hsla(241, 72%, 46%, 0), hsla(256, 72%, 46%, 1));
+    border-radius: 50%;
+}
+.box .number h1{
+    font-size: 80px;
+    color: hsl(0, 0%, 100%);
+}
+.box .number p{
+    font-size: 18px;
+    color: hsl(241, 100%, 89%);
+}
+/*-----------------------------------------------------------------------------------------------*/
+/*-------------------------------------------BOX 2------------------------------------------------*/
+.box2{
+    padding: 40px;
+}
+#ok{
+    color: hsl(241, 100%, 89%);
+}
+.reaction{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: hsla(0, 100%, 67%, 0.1);
+    padding: 1px;
+    border-radius: 10px;
+}
+.reaction1{
+    display: flex;
+    color: hsl(0, 100%, 67%);
+}
+.reaction2{
+    display: flex;
+    margin-left: auto;
+    gap: 5px;
+}
+
+
+.memory{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: hsla(39, 100%, 56%, 0.1);
+    padding: 1px;
+    border-radius: 10px;
+}
+.memory1{
+    display: flex;
+    color: hsl(39, 100%, 56%);
+}
+.memory2{
+    display: flex;
+    gap: 5px;
+}
+
+
+.verbal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: hsla(166, 100%, 37%, 0.1);
+    padding: 1px;
+    border-radius: 10px;
+}
+.verbal1{
+    display: flex;
+    color: hsl(166, 100%, 37%);
+}
+.verbal2{
+    display: flex;
+    gap: 5px;
+}
+
+
+.visual{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: hsla(234, 85%, 45%, 0.1);
+    padding: 1px;
+    border-radius: 10px;
+}
+.visual1{
+    display: flex;
+    color: hsl(234, 85%, 45%);
+}
+.visual2{
+    display: flex;
+    gap: 5px;
+    margin-left: 150px;
+}
+/*-----------------------------------------------------------------------------------------------*/
+.button{
+    width: 200px;
+    height: 40px;
+    display: block;
+    margin: 0 auto;
+    border: none;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(224, 30%, 27%);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s; /* შეტანე აქ, რათა hover წყვილში smoothly გაკეთდეს */
+}
+
+.button:hover{
+    background-image: linear-gradient(to top, hsl(241, 81%, 54%), hsl(252, 100%, 67%));
+}
